@@ -1,7 +1,7 @@
 {
-  "version": "1.3.2",
-  "download_url": "https://github.com/wzy122020200/aigj/releases/download/v1.3.2/ZaoJieAi-Setup-1.3.2.exe",
-  "notes": "修复已知问题,详见公告.",
+  "version": "1.3.3",
+  "download_url": "https://github.com/wzy122020200/aigj/releases/download/v1.3.3/ZaoJieAi-Setup-1.3.3.exe",
+  "notes": "更新内容看公告/n 如果更新太慢打开tun模式 就是虚拟网卡模式/n 如果还是太慢找我要安装包/n 激活码过期随时找我要.",
   "announcement_url": "https://frosty-grass-b193.wzy122020200.workers.dev/announcements.json",
   "license_api_url": "https://zaojie-license-api.wzy122020200.workers.dev/api/license/verify"
 }
